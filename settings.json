@@ -1,0 +1,146 @@
+{
+  "model": "opus",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-log-event.sh",
+            "timeout": 5,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-log-event.sh",
+            "timeout": 5,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-log-event.sh",
+            "timeout": 5,
+            "async": true
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-check-ready.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-log-event.sh",
+            "timeout": 5,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /public/home/hpc254701055/.claude/hooks/aris-meta-opt-log-event.sh",
+            "timeout": 5,
+            "async": true
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "padding": 0
+  },
+  "enabledPlugins": {
+    "claude-code-harness@claude-code-harness-marketplace": true,
+    "claude-md-management@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true,
+    "codex@openai-codex": true,
+    "context7@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-code-harness-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "Chachamaru127/claude-code-harness"
+      },
+      "autoUpdate": true
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      },
+      "autoUpdate": true
+    }
+  },
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "不抛弃，不放弃, 加载还在继续...",
+      "好好活就是做有意义的事，做有意义的事就是好好活。",
+      "光荣在于平淡，艰巨在于漫长。",
+      "别混日子了，小心日子把你们给混了。",
+      "平常心，平常心, 等它加载完...",
+      "想到和得到，中间还有两个字，那就是做到。",
+      "人不能过得太舒服，太舒服了会出问题。",
+      "信念这玩意儿不是说出来的，是做出来的。",
+      "只要今天比昨天好，这不就是希望吗？",
+      "有意义就是好好活，好好活就是做有意义的事。",
+      "岂曰无衣，与子同袍。",
+      "命都不要，就要安逸。",
+      "我们总想安逸，可命都不要，就要安逸。",
+      "中国人死都不怕，就怕不安逸。",
+      "走啊，我带你们回家。",
+      "我们不仅失去了一只在死时可以握住的手，我们失去的是我们所有人。",
+      "少年人要心忙，忙起来，则能振刷阳气，提振精神。",
+      "我们是一群在黑暗里行走的人，点燃自己，照亮别人。",
+      "我想让事情是它本来该有的那个样子。",
+      "一辈子很短，如白驹过隙，转瞬即逝。可这种心情很长，如高山大川，绵延不绝。"
+    ]
+  },
+  "alwaysThinkingEnabled": false,
+  "effortLevel": "xhigh",
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "dark-ansi"
+}

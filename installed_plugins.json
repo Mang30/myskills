@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "plugins": {
+    "codex@openai-codex": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/openai-codex/codex/1.0.4",
+        "version": "1.0.4",
+        "installedAt": "2026-04-01T11:31:57.117Z",
+        "lastUpdated": "2026-04-22T13:05:13.894Z",
+        "gitCommitSha": "8e403f9d4b496b0b0aff50fa3673f889f6a22cb1"
+      }
+    ],
+    "claude-code-harness@claude-code-harness-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-code-harness-marketplace/claude-code-harness/4.12.11",
+        "version": "4.12.11",
+        "installedAt": "2026-04-22T13:03:55.989Z",
+        "lastUpdated": "2026-05-28T05:45:59.725Z",
+        "gitCommitSha": "f9811d89e9f9a4a9d43e7f6e9dad7e9985f5e9df"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/superpowers/5.1.0",
+        "version": "5.1.0",
+        "installedAt": "2026-05-24T06:57:08.941Z",
+        "lastUpdated": "2026-05-24T06:57:08.941Z",
+        "gitCommitSha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/context7/8435428dfc0f",
+        "version": "8435428dfc0f",
+        "installedAt": "2026-05-24T06:59:37.801Z",
+        "lastUpdated": "2026-05-29T07:30:48.803Z",
+        "gitCommitSha": "8435428dfc0fd6e4fea1c8e505ef5022b1f0d403"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/code-review/8435428dfc0f",
+        "version": "8435428dfc0f",
+        "installedAt": "2026-05-25T08:02:06.089Z",
+        "lastUpdated": "2026-05-29T07:30:48.806Z",
+        "gitCommitSha": "8435428dfc0fd6e4fea1c8e505ef5022b1f0d403"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/code-simplifier/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-25T08:02:59.195Z",
+        "lastUpdated": "2026-05-25T08:02:59.195Z",
+        "gitCommitSha": "1b527e2ee74e6dbd198e22cd41701c3b6f47dfec"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/claude-md-management/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-25T08:03:04.186Z",
+        "lastUpdated": "2026-05-25T08:03:04.186Z",
+        "gitCommitSha": "1b527e2ee74e6dbd198e22cd41701c3b6f47dfec"
+      }
+    ],
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/public/home/hpc254701055/.claude/plugins/cache/claude-plugins-official/github/8435428dfc0f",
+        "version": "8435428dfc0f",
+        "installedAt": "2026-05-25T08:28:11.006Z",
+        "lastUpdated": "2026-05-29T07:30:48.809Z",
+        "gitCommitSha": "8435428dfc0fd6e4fea1c8e505ef5022b1f0d403"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "superpowers@git+https://github.com/obra/superpowers.git"
+  ],
+  "mcp": {
+    "codex": {
+      "type": "local",
+      "command": ["codex", "mcp-server"],
+      "enabled": true,
+      "env": {}
+    }
+  }
+}
